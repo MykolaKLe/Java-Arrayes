@@ -1,5 +1,5 @@
 public class MethodesArray1 {
-    public static String arraySum2(char[] ar) {
+    public static String arraySum(char[] ar) {
         String res = "";
         for (char c: ar){
             res = res + c;
@@ -13,7 +13,7 @@ public class MethodesArray1 {
 
 
 
-    public static String arraySum(char[] ar) {
+    public static String arraySum(String[] ar) {
         String res = "";//empty string
         for (String s: ar) {
             //result += s;
