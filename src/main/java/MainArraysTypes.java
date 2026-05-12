@@ -17,6 +17,12 @@ public class MainArraysTypes {
         //              0    1    2
         float[] arf = {6.2F,5.7F,8.4F};
 
+        MethodArray.printArray(ars);
+        MethodArray.printArray(arb);
+        MethodArray.printArray(arbool);
         MethodArray.printArray(arf);
+        MethodArray.printArray(ard);
+        MethodArray.printArray(ari);
+        MethodArray.printArray(arc);
 }
 }
