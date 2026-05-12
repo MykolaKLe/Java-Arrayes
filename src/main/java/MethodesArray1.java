@@ -19,7 +19,7 @@ public class MethodesArray1 {
         res +=".";
         return res;
     }
-
+//
 
 
     public static int arraySum(int[] ar){

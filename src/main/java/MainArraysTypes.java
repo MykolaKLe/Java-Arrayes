@@ -24,7 +24,7 @@ public class MainArraysTypes {
         //MethodArray.printArray(ard);
         //MethodArray.printArray(ari);
         //MethodArray.printArray(arc);
-
+//
         System.out.println(MethodesArray1.arraySum(arc));
         System.out.println(MethodesArray1.arraySum(arb));
         System.out.println(MethodesArray1.arraySum(ars));
