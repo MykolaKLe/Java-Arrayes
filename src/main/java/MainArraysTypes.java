@@ -17,7 +17,7 @@ public class MainArraysTypes {
         //              0    1    2
         float[] arf = {6.2F,5.7F,8.4F};
 
-        MethodArray.printArray(ard);
+        //MethodArray.printArray(ard);
         //MethodArray.printArray(arb);
         //MethodArray.printArray(arbool);
         //MethodArray.printArray(arf);
@@ -26,5 +26,11 @@ public class MainArraysTypes {
         //MethodArray.printArray(arc);
 
         System.out.println(MethodesArray1.arraySum(arc));
+        System.out.println(MethodesArray1.arraySum(arb));
+        System.out.println(MethodesArray1.arraySum(ars));
+        System.out.println(MethodesArray1.arraySum(arf));
+        System.out.println(MethodesArray1.arraySum(ari));
+        System.out.println(MethodesArray1.arraySum(arbool));
+        System.out.println(MethodesArray1.arraySum(ard));
 }
 }
