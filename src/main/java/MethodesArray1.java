@@ -1,4 +1,30 @@
 public class MethodesArray1 {
+    public static String arraySum2(char[] ar) {
+        String res = "";
+        for (char c: ar){
+            res = res + c;
+            // res +=c;
+
+        }
+        return res;
+    }
+
+
+
+
+
+    public static String arraySum(char[] ar) {
+        String res = "";//empty string
+        for (String s: ar) {
+            //result += s;
+            res = res + s + " ";
+        }
+        res +=".";
+        return res;
+    }
+
+
+
     public static int arraySum(int[] ar){
         int sum = 0;
         for (int num : ar) {
